@@ -1,0 +1,6 @@
+@connectors.bankb_sim_HostAddress = http://localhost:5112
+
+GET {{connectors.bankb_sim_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

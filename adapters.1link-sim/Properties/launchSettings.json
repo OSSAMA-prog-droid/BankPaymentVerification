@@ -1,0 +1,12 @@
+﻿{
+    "$schema": "https://json.schemastore.org/launchsettings.json",
+    "profiles": {
+        "adapters.1link-sim": {
+            "commandName": "Project",
+            "dotnetRunMessages": true,
+            "launchBrowser": false,
+            "applicationUrl": "http://localhost:5004;https://localhost:7004",
+            "environmentVariables": { "ASPNETCORE_ENVIRONMENT": "Development" }
+        }
+    }
+}

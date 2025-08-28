@@ -1,0 +1,6 @@
+@adapters._1link_sim_HostAddress = http://localhost:5223
+
+GET {{adapters._1link_sim_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
